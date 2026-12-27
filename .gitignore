@@ -1,0 +1,17 @@
+﻿.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+.vscode/
+.idea/
+*.log
+.pytest_cache/
+.coverage
+
+# Nested reference repository
+Explainable-credit-risk-assessment/
